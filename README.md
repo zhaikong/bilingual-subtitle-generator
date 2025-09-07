@@ -24,7 +24,17 @@
 
 ## 🚀 快速开始
 
-### 1. 环境准备
+### 1. 下载项目
+
+```bash
+# 克隆项目到本地
+git clone https://github.com/zhaikong/bilingual-subtitle-generator.git
+
+# 进入项目目录
+cd bilingual-subtitle-generator
+```
+
+### 2. 环境准备
 
 ```bash
 # 确保Python 3.8+
@@ -34,7 +44,7 @@ python --version
 pip install -r requirements.txt
 ```
 
-### 2. 启动Ollama服务
+### 3. 启动Ollama服务
 
 ```bash
 # 安装Ollama (如果未安装)
@@ -47,7 +57,7 @@ ollama pull huihui_ai/hunyuan-mt-abliterated
 ollama list
 ```
 
-### 3. 启动GUI应用
+### 4. 启动GUI应用
 
 ```bash
 # 启动桌面应用
