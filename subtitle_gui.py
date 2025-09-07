@@ -6,6 +6,11 @@ Professional Cinema-Grade Subtitle Generator
 基于20年PyQt6设计经验，为影院级翻译工具打造的专业界面
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import sys
 import os
 import json
